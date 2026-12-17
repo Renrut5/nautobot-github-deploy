@@ -63,8 +63,8 @@ jobs:
           cat <<EOF > $ENV_VALUES
           ---
           nautobot:
-            secretKey: ${{ secrets.NAUTOBOT_SECRET_KEY }}
-            allowed_hosts: ${{ vars.NB_ALLOWED_HOSTS }}
+            secretKey: "${{ secrets.NAUTOBOT_SECRET_KEY }}"
+            allowed_hosts: "${{ vars.NB_ALLOWED_HOSTS }}"
             replicaCount: ${{ vars.NB_REPLICA_COUNT || '1' }}
             image:
               registry: "ghcr.io"
